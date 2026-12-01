@@ -1,0 +1,4 @@
+Please find my Big Data Platforms & Analytics assignment attached as a single zip file.
+The report (report/Assignment_Report.pdf) answers Parts 1-4 and also covers Kafka streaming and distributed ML training.
+The PySpark, MapReduce, streaming and ML code is in the code folder, and the console output of every run is in outputs,
+so all numbers in the report can be checked. README.md explains how to run everything.
