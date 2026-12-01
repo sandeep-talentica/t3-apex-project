@@ -1,0 +1,13 @@
+Please find my ML Model Engineering assignment attached as a single PDF report.
+The code, pinned dependencies and run steps are in my public GitHub repository, linked on the title page and in Section 6:
+https://github.com/sandeep-talentica/mini-production-ml-system
+
+
+
+Next steps
+1. Create the public repo under sandeep-talentica with your personal account.
+2. Push:
+git remote add origin https://github.com/sandeep-talentica/mini-production-ml-system.git
+git push -u origin main
+3. Check the Actions tab is green.
+4. Upload MLME_Assignment_2025EM1200293_Sandeep_Kumar.pdf from the ml_model folder to the LMS. It's the latest copy.
